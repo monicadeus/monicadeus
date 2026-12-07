@@ -1,4 +1,4 @@
-### Hola, soy Mónica 👋
+### Hola, soy Mónica 
 
 Estudiante de **Ingeniería en Análisis de Datos e Inteligencia Artificial** en la Universidad Católica del Uruguay (Montevideo).
 Me interesan el análisis de datos, la calidad de datos y el *machine learning* aplicado a problemas reales.
